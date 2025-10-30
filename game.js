@@ -275,8 +275,6 @@ function gameRenderPost() {
     new LJS.Color(21, 23, 203, 0.78)
   );
 
-  highScore = 10;
-
   if (highScore) {
     LJS.drawText(
       `Best time: ${highScore}s`,
